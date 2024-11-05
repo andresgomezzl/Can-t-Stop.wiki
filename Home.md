@@ -1,1 +1,1 @@
-Welcome to the Can-t-Stop wiki!
+Bienvenido a la wiki de Can´t Stop

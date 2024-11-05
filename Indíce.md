@@ -12,8 +12,4 @@
 
 6. [Clases y Estructuras de Código](https://github.com/andresgomezzl/Can-t-Stop/wiki/_new#clases-y-estructuras-de-c%C3%B3digo)
 
-7. [Consejos y Estrategias](https://github.com/andresgomezzl/Can-t-Stop/wiki/_new#consejos-y-estrategias)
-
-8. [Variantes del Juego](https://github.com/andresgomezzl/Can-t-Stop/wiki/_new#variantes-del-juego)
-
-9. [Ejecutar el Juego](https://github.com/andresgomezzl/Can-t-Stop/wiki/_new#ejecutar-el-juego)
+7. [Ejecutar el Juego](https://github.com/andresgomezzl/Can-t-Stop/wiki/_new#ejecutar-el-juego)

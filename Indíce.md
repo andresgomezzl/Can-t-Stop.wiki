@@ -1,6 +1,6 @@
 
 
-1. [Introducción](https://github.com/andresgomezzl/Can-t-Stop/wiki/_new#introducci%C3%B3n)
+1. [Introducción](https://github.com/andresgomezzl/Can-t-Stop/wiki/Introducci%C3%B3n)
 
 2. [Objetivo del Juego](https://github.com/andresgomezzl/Can-t-Stop/wiki/_new#objetivo-del-juego)
 

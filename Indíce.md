@@ -1,4 +1,4 @@
-`1. `### Índice
+
 
 1. [Introducción](https://github.com/andresgomezzl/Can-t-Stop/wiki/_new#introducci%C3%B3n)
 
